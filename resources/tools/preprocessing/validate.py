@@ -1,7 +1,8 @@
 """Check that every mesh in dataset/ is valid.
 
-A valid mesh is orientable, connected, vertex-manifold and closed, does not intersect itself (so it is
-embedded in 3D space), and bounds a handlebody.
+A valid mesh is orientable, connected, vertex-manifold and closed, is oriented outward (so it bounds a finite
+solid, not the infinite outside), does not intersect itself (so it is embedded in 3D space), and bounds a
+handlebody.
 
 A handlebody (https://en.wikipedia.org/wiki/Handlebody) is a ball with solid handles attached: a thickened
 graph. A closed surface of genus 0 always bounds a ball (Alexander), so it passes right away. A closed surface
@@ -172,6 +173,12 @@ def is_closed(mesh) -> bool:
     return mesh.is_watertight
 
 
+# To verify that a mesh is oriented outward, the signed volume it encloses must be positive. An inside-out
+# mesh (normals pointing into the solid) has a negative volume: it bounds the infinite outside instead.
+def is_outward(mesh) -> bool:
+    return mesh.volume > 0
+
+
 # To verify that a mesh is embedded, no two triangles that do not share a vertex or edge may intersect
 def is_self_intersection_free(mesh) -> bool:
     """No two triangles that share no vertex intersect (MeshLab). Triangles folded flat onto a
@@ -185,7 +192,7 @@ def is_self_intersection_free(mesh) -> bool:
 
 
 # We consider a mesh to be valid if it is orientable, connected, vertex-manifold, edge-manifold, and closed,
-# does not intersect itself, and the solid it bounds is confirmed to be a handlebody (see is_handlebody)
+# is oriented outward, does not intersect itself, and the solid it bounds is confirmed to be a handlebody (see is_handlebody)
 def is_valid(mesh) -> bool:
     orientable = is_orientable(mesh)
     connected = is_connected(mesh)
@@ -201,6 +208,9 @@ def is_valid(mesh) -> bool:
     if not closed:
         print("The mesh is not closed.")
     if not (orientable and connected and vertex_manifold and closed):
+        return False
+    if not is_outward(mesh):
+        print("The mesh is inside out.")
         return False
     if not is_self_intersection_free(mesh):
         print("The mesh intersects itself.")
