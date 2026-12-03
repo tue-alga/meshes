@@ -735,3 +735,201 @@ hippo_espona,Espona + Princeton + Maxim Snoep (repaired),https://gfx.cs.princeto
 heptoroid_berkeley,UC Berkeley + Princeton + Maxim Snoep (simplified),https://gfx.cs.princeton.edu/proj/sugcon/models/#heptoroid
 brain_princeton,"Princeton suggestive contours + Maxim Snoep (repaired, simplified)",https://gfx.cs.princeton.edu/proj/sugcon/models/
 torus_princeton,Princeton suggestive contours,https://gfx.cs.princeton.edu/proj/sugcon/models/
+am_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+anchor_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+armadillo_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+bear_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+bearbis_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+blob_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+bunny00_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+cactus_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+couplingdown_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+dino_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+doubletorus_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+dragknob_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+eight_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+hand_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+handle_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+hole_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+homer_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+joint_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+oblong_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+part_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+pinion_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+pinionsmall_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+pipe_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+rotor_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+rotorsmall_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+sphere_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+spool_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+star_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+step_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+triceratops_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+turbine_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+u_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+uarch_cgal,CGAL + TetGenTests,https://github.com/CGAL/cgal/tree/main/Data/data/meshes
+screwdriver_meshlab,MeshLab + TetGenTests,https://github.com/cnr-isti-vclab/meshlab/tree/main/sample
+casting_meshlab,MeshLab + TetGenTests,https://github.com/cnr-isti-vclab/meshlab/tree/main/sample
+knot_meshlab,MeshLab + TetGenTests,https://github.com/cnr-isti-vclab/meshlab/tree/main/sample
+1797609in1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+204388s_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+2115166_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+28270561_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+4ktxs_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+65fnb0828s41stwb_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+70490_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+77226828_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+917fusee_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+918pumpcartersup21032006_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+a06b6093h102_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+aes941_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+anc1011_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+angle1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+angled_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+ansib18211hx1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+assy4_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+assy5_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+badbracket1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+base1part1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+bendix11_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+biellettesolid_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+block11_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+block12_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+block21_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+block31_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+block40_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+boeingpart1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+bracket1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+brickthin_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+cad51_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+cad61_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+caddy02101_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+caddy035_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+cami1a1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+cimplex1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+cognit1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+completepart31_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+component8_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+crankcse1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+cross1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+cursore02_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+daratech1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+dashpot1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+deckel_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+demo041_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+demo101_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+drilltrace11_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+elbowchange_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+ex21_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+expfeats11_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+f6691_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+fork1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+gear16_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+gear24b_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+gear40_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+gearap214_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+gearflat_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+gearhelix_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+gehaeuse_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+gimbal1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+glass11_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+glass21_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+goodbracket1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+gooddie1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+goodchamberor1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+goodpart11_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+holes101_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+impeller1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+impellerhousing1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+innermalloctb1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+iron1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+iso14649demo_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+iso32211030_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+joe01a1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+kolben_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+kurbelwelle_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+landinggear8_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+lcas838l_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+linkagearm421_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+linkagearm431_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+lowercarriage_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+mapbom40_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+modellodsmc_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+monster41_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+nbt3205a_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+opticshousing1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+part01ex1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+part031_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+part041_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+part091_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+part101_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+part111_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+part121_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+part13ex1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+part14_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+pb12_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+ph4m3st_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+pump1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+r973_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+rad_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+rearplate361_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+retainer1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+rkm0121_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+s1a86ap024s030_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+s718y60g_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+sbracket1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+scannerall2_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+screw_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+simpleboeingpart_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+simplebracket21_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+slidingstop1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+spacer661_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+spinner31_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+spinner41_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+submarine_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+supportframe1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+susd201_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+switchmech1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+team21_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+thinwall1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+tmountop201_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+toolingblock11_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+toolingplate1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+transmitter1_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+vh3148ae22_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+vstraining_sihang,sihang0592 + TetGenTests + Maxim Snoep (re-oriented),https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf
+slit1_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+slit10_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+slit2_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+slit5_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+slit7_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+spike110_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+spike17_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+spike1010_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+spike104_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+spike107_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+spike210_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+spike27_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+spike510_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+spike57_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+stanfordbunny_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+wedge1_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+wedge10_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+wedge2_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+wedge5_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+wedge7_testingdrafts,TestingDrafts + TetGenTests,https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts
+cav2_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+cutsphere_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+donut_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+gear_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+l_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+model1_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+obj3_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+oneram6_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+schoenhardt_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+socket_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+socket2_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+sphere_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+tahol_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+tire_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen
+truncated_tetgen,TetGen + TetGenTests + Maxim Snoep (triangulated),https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen

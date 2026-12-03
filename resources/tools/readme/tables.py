@@ -68,6 +68,7 @@ ARCHIVE_URLS = {
     "Oded Stein": "https://github.com/odedstein/meshes",
     "Keenan Crane": "https://www.cs.cmu.edu/~kmcrane/Projects/ModelRepository/",
     "Princeton": "https://gfx.cs.princeton.edu/proj/sugcon/models/",
+    "TetGenTests": "https://codeberg.org/TetGen/TetGenTests",
 }
 
 
