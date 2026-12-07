@@ -205,27 +205,24 @@ CITATIONS = {
         "[huggingface.co/datasets/alecjacobson/threedscans](https://huggingface.co/datasets/alecjacobson/threedscans)",
     "https://github.com/CGAL/cgal/tree/main/Data/data/meshes":
         "THE CGAL PROJECT: _CGAL User and Reference Manual_. CGAL Editorial Board. Test meshes from "
-        "[github.com/CGAL/cgal/tree/main/Data/data/meshes](https://github.com/CGAL/cgal/tree/main/Data/data/meshes). "
-        "Licence: CC0 1.0, since CGAL's LICENSE.md puts files outside its release tarballs under CC0 unless marked otherwise",
+        "[github.com/CGAL/cgal/tree/main/Data/data/meshes](https://github.com/CGAL/cgal/tree/main/Data/data/meshes)",
     # --- TetGen test models (https://codeberg.org/TetGen/TetGenTests)
     "https://github.com/cnr-isti-vclab/meshlab/tree/main/sample":
         "CIGNONI P., CALLIERI M., CORSINI M., DELLEPIANE M., GANOVELLI F., RANZUGLIA G.: MeshLab: an open-source "
         "mesh processing tool. In _Eurographics Italian Chapter Conference_ (2008). "
         "[doi:10.2312/LocalChapterEvents/ItalChap/ItalianChapConf2008/129-136](https://doi.org/10.2312/LocalChapterEvents/ItalChap/ItalianChapConf2008/129-136). "
         "Sample meshes from [github.com/cnr-isti-vclab/meshlab/tree/main/sample](https://github.com/cnr-isti-vclab/meshlab/tree/main/sample): "
-        "casting from the AIM@SHAPE shape repository, screwdriver from Cyberware, knot from the Visual Computing Lab. "
-        "Licence: not stated; MeshLab calls the samples \"intended for internal testing only\" and refers to the original sites",
+        "casting from the AIM@SHAPE shape repository, screwdriver from Cyberware, knot from the Visual Computing Lab",
     "https://codeberg.org/TetGen/TetGenTests/src/branch/main/testingdrafts":
         "TestingDrafts Julia project: test geometries for TetGen. "
-        "[codeberg.org/TetGen/TetGenTests](https://codeberg.org/TetGen/TetGenTests). Licence: CC0 1.0",
+        "[codeberg.org/TetGen/TetGenTests](https://codeberg.org/TetGen/TetGenTests)",
     "https://codeberg.org/TetGen/TetGenTests/src/branch/main/stp_surf":
         "sihang0592: surface meshes created from various STEP files (the STEP sources are not named). "
-        "[codeberg.org/TetGen/TetGenTests](https://codeberg.org/TetGen/TetGenTests). Licence: none stated",
+        "[codeberg.org/TetGen/TetGenTests](https://codeberg.org/TetGen/TetGenTests)",
     "https://codeberg.org/TetGen/TetGenTests/src/branch/main/tetgen":
         "SI H.: TetGen, a Delaunay-based quality tetrahedral mesh generator. _ACM Transactions on Mathematical "
         "Software 41_, 2 (2015). [doi:10.1145/2629697](https://doi.org/10.1145/2629697). Example geometries from the "
-        "TetGen distribution, via [codeberg.org/TetGen/TetGenTests](https://codeberg.org/TetGen/TetGenTests). "
-        "Licence: AGPLv3 (TetGen's licence)",
+        "TetGen distribution, via [codeberg.org/TetGen/TetGenTests](https://codeberg.org/TetGen/TetGenTests)",
     "https://knotplot.com/":
         "SCHAREIN R., BOOTH K. S.: Interactive knot theory with KnotPlot. In _Multimedia Tools for Communicating "
         "Mathematics_, Mathematics and Visualization (2002). "
